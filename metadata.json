@@ -1,0 +1,6 @@
+{
+  "name": "Dhaba-Munshi - Restaurant Ka Smart Munshi",
+  "description": "Smart QR menu, WhatsApp ordering, kitchen slips, voice orders, stock alerts, and daily munshi reports for Pakistani dhabas and restaurants.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
